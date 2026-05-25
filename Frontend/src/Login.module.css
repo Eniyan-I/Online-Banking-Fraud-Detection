@@ -1,0 +1,87 @@
+body{
+  all:unset;
+
+}
+.container{
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    height: 100vh;
+    width: 100%;
+    background-image: url('./assets/ss.jpg');
+    background-size: cover; 
+    background-position: center; 
+    background-repeat: no-repeat; 
+    background-attachment: fixed;
+}
+.maindiv{
+    background: rgba(240, 234, 234, 0.1); /* Subtle white tint */
+    backdrop-filter: blur(5px);         /* Blurs the background image behind it */
+    border: 3px solid rgba(0, 0, 0, 0.3); /* Translucent white border */
+    border-radius: 20px;
+    padding:40px;     
+    margin-top: 35px;   
+    margin-right: 15%;  
+    display: flex;
+    flex-direction: column;
+}
+.titlemain{
+    margin-top: 0px;
+    color: black;
+    margin-bottom: 0px;
+
+}
+.desc{
+    margin-top: 5px;
+    color: black;
+    margin-bottom: 2px;
+}
+.title{
+    color: black;
+    font-size: xx-large;
+    font-weight: bold;
+    margin-top: 40px;
+    margin-bottom: 15px;
+}
+.inputfield{
+  position: relative;
+  background: transparent;
+  border: 2px solid rgb(0, 0, 0);
+  backdrop-filter:blur(40px);
+  width: 350px;
+  height:8px;
+  border-radius: 10px;
+  padding:25px;
+  margin-bottom: 10px;
+  padding-bottom: 25px;
+  border-color: #000000;
+  color:rgb(0, 0, 0)
+}
+input::placeholder {
+  color: rgb(0, 0, 0);
+  opacity: 1;
+}
+.addbutton{
+  margin-top: 1px;
+  background-color:  rgb(97, 97, 255);
+  width: 400px;
+  height:50px;
+  margin-top: 10px;
+  border-radius: 10px;
+  font-weight: bold;
+}
+.addbutton:hover{
+  background-color: rgb(57, 57, 248);
+}
+.addbutton:active{
+  background-color: rgb(103, 103, 245);
+}
+.pic{
+  margin-top: 30px;
+}
+.failed{
+  color: red;
+  margin-top: 8px;
+  font-weight: bold;
+  text-align: center;
+}

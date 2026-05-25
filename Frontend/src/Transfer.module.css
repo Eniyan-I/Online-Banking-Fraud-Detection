@@ -1,0 +1,63 @@
+@keyframes appear {
+  from {
+    opacity: 0;
+    transform: scale(0.5); /* Use transform for better compatibility */
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+p{
+    margin-top: -20px;
+    margin-bottom: 0px;
+}
+.maindiv{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    width: 800px;
+}
+.note{
+    margin-top: 25px;
+    margin-left: 20px;
+    background-color: white;
+    display: flex;
+    height:70px;
+    width:400px;
+    border-radius: 15px;
+}
+.receiver{
+    margin-top: 25px;
+    color: black;
+    background-color: rgb(255, 255, 255);
+    border-top: 1px;
+    border-left: 1px;
+    border-right: 1px;
+    width: 400px;
+}
+.receiver:focus{
+    outline: none;
+}
+.btn{
+    margin-top: 40px;
+    width:800px;
+    background-color: rgb(87, 87, 248);
+}
+.btn:hover{
+  background-color: rgb(57, 57, 248);
+}
+.btn:active{
+  background-color: rgb(103, 103, 245);
+}
+.note{
+    color: black;
+}
+
+.block {
+    opacity: 0; /* Start hidden */
+}
+.block.animate-now {
+    display: block;
+    animation: appear 0.2s ease-out forwards;
+}

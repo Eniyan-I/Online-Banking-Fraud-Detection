@@ -1,0 +1,113 @@
+@keyframes appear {
+  from {
+    opacity: 0;
+    transform: scale(0.5); /* Use transform for better compatibility */
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+body{
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.greet{
+    margin-top: 20px;
+    color: black;
+    font-weight: bold;
+    font-size: xx-large;
+    margin-bottom: 10px;
+}
+.maindiv{
+    padding-right: 50px;
+}
+.baldiv{
+    margin-top: 70px;
+    margin-bottom: 40px;
+    border-bottom: 2px solid grey;
+}
+.preddiv{
+    margin-top: 70px;
+    margin-bottom: 40px;
+    border-bottom: 2px solid grey;
+}
+.recentdiv{
+    margin-top: 70px;
+    margin-bottom: 40px;
+    border-bottom: 2px solid grey;
+    display: flex;
+    justify-content: space-between;
+}
+.viewbtn{
+    margin-right: 20px;
+    color: black;
+}
+.fontshead{
+    color: black;
+    font-size: x-large;
+    font-weight: bold;
+    margin-bottom: 0px
+}
+
+.fonts{
+    margin-top: 5px;
+    color:black;
+    font-size: large;
+}
+.maincard{
+    background:rgb(100, 100, 254);
+    border: 1px solid rgba(0, 0, 0, 0.3);
+    max-width: 800px;
+    width: 100%;
+    border-radius: 16px;
+    padding:30px;     
+    margin-top: 35px;   
+    margin-right: 15%; 
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.05);
+    color:rgb(255, 255, 255)
+}
+.fraudcard{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+.fraudp{
+    margin: 5px;
+    font-weight:500;
+}
+.fraudbtn{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    margin-top: 10px;
+    margin-bottom: -25px;
+}
+.btn1{
+    width:180px;
+    margin: 10px;
+    background-color: rgb(174, 180, 248);
+}
+.btn1:hover{
+    background-color: lightgreen;
+    color: black;
+}
+.btn2{
+    width:180px;
+    margin: 10px;
+    background-color: rgb(174, 180, 248);
+}
+.btn2:hover{
+    background-color: rgb(252, 252, 95);
+    color: black;
+}
+.block {
+    opacity: 0; /* Start hidden */
+}
+.block.animate-now {
+    display: block;
+    animation: appear 0.2s ease-out forwards;
+}

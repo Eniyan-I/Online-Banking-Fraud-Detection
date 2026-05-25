@@ -1,0 +1,60 @@
+@keyframes appear {
+  from {
+    opacity: 0;
+    transform: scale(0.5); /* Use transform for better compatibility */
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+
+.dela{
+    margin-right: 50px;
+    background-color: rgb(100, 100, 254);
+    color: white;
+    padding-left: 20px;
+    padding-bottom: 10px;
+    border-radius: 5px;
+    padding-top: 1px;
+}
+.font{
+    margin-top: 10px;
+    margin-bottom: 20px;
+}
+.header{
+    margin-top: 70px;
+    display: flex;
+    width: 100%;
+    padding: 10px;
+    box-sizing: border-box;
+    font-weight: bolder;
+}
+.col{
+    padding-top: 20px;
+    flex:1;
+    margin-left: 5px;
+}
+.vals{
+    font-family:'Courier New', Courier, monospace;
+    align-items: center;
+    margin-left: 2px;
+    margin-top: 5px;
+    display: flex;
+    justify-content: space-around;
+}
+
+.block {
+    opacity: 0; /* Start hidden */
+}
+.block.animate-now {
+    display: block;
+    animation: appear 0.2s ease-out forwards;
+}
+
+.pending { background-color: #fef9c3; height: 50px; border-radius: 10px;}
+.blocked { background-color: #dbdbdb; height: 50px; border-radius: 10px;}
+.success { background-color: #beffd2; height: 50px; border-radius: 10px;}
+.failed { background-color: #feb5b5; height: 50px; border-radius: 10px;}
+.default { background-color: white; height: 50px; border-radius: 10px;}

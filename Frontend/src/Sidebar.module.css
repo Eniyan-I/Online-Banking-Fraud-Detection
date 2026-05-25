@@ -1,0 +1,54 @@
+
+.sidebar {
+  background: aliceblue;
+  backdrop-filter: blur(5px); 
+  width: 260px;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  position: fixed;
+  left: 0;
+  top: 0;
+  color: black;
+  font-weight: bolder;
+}
+.logo{
+    padding-top: 20px;
+    padding-left: 10%;
+    font-size: xx-large;
+    margin-bottom: 40px;
+}
+.navbtn{
+    background-color: aliceblue;
+    color: black;
+    height:50px;
+    display: flex;
+    justify-content: start;
+    padding-left: 25px;
+    align-items: center;   
+    border-radius: -50px;
+    outline: 0px;
+}
+.navbtn:active{
+    background-color: rgb(192, 217, 239);
+}
+.active {
+  border-radius: 5px;
+  background-color: rgb(87, 87, 248)!important; /* Stays blue after clicking */
+  color: rgb(255, 255, 255) !important;           /* Text turns white for contrast */
+}
+
+.logoutBtn{
+    position: fixed;
+    bottom: 30px;
+    margin-left: 39%;
+    width:150px;
+    background-color:aliceblue;
+    align-items :end;
+    color: rgb(255, 0, 0);
+    border: 0px;
+}
+.icon{
+    font-size: x-large;
+    margin-right: 15px;
+}
